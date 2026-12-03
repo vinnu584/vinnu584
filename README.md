@@ -11,10 +11,12 @@ I build forecasting models, BI dashboards and LLM applications that turn messy b
 | [**Retail Demand Forecasting**](https://github.com/vinnu584/retail-demand-forecasting): weekly demand for 200 products, linear models vs LightGBM in a rolling-origin backtest (−20% error vs baseline) | Time-series feature engineering, model evaluation, business framing |
 | [**Customer Churn Prediction**](https://github.com/vinnu584/customer-churn-prediction): SHAP explanations, profit-based targeting and a Streamlit retention dashboard | Classification, explainable AI, BI dashboards |
 | [**RAG Document Assistant**](https://github.com/vinnu584/rag-document-assistant): hybrid BM25 + TF-IDF retrieval with cited Claude answers and retrieval evaluation | LLM applications, information retrieval, evaluation |
-| [**Wine Quality Prediction**](https://github.com/vinnu584/Wine-quality-prediction): imbalanced classification, 0.94 ROC-AUC, Flask + Docker | Model selection, deployment |
+| [**Predictive Maintenance**](https://github.com/vinnu584/predictive-maintenance-rul): remaining useful life of jet engines from 14 sensor streams (NASA C-MAPSS), test RMSE 12 cycles, 92% of near-failure engines caught | Time-series features, grouped validation, maintenance decisions |
+| [**Mini GPT from Scratch**](https://github.com/vinnu584/mini-gpt-from-scratch): decoder-only transformer in PyTorch, trained on Shakespeare (perplexity 5.3) | Transformers, attention, deep learning fundamentals |
+| [**ML Model API**](https://github.com/vinnu584/ml-model-api): FastAPI service with validation, Docker, CI/CD and PSI drift monitoring | MLOps, deployment, monitoring |
 
 #### 🛠 Tools
-Python · pandas · scikit-learn · LightGBM · XGBoost · SHAP · SQL · Power BI · Streamlit · Flask · Docker · Git · n8n · Claude & Gemini APIs
+Python · pandas · scikit-learn · LightGBM · XGBoost · PyTorch · SHAP · SQL · Power BI · Streamlit · FastAPI · Docker · GitHub Actions · Git · n8n · Claude & Gemini APIs
 
 #### 🎯 Currently
 Looking for a **master's thesis** or **working-student role** in data science, machine learning or AI (Munich or remote).
