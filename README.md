@@ -1,27 +1,76 @@
-### Hi, I'm Vinay 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="Vinay Kumar Dachepalli – Data Scientist, ML Engineer, AI Engineer" width="100%">
+</p>
 
-**Data Scientist / ML Engineer** · M.Sc. Data Science & Business Intelligence at ISM Munich · before data, 10 years building and running a retail and wholesale business in India.
+<p align="center">
+  <a href="https://linkedin.com/in/vinay-kumar-dachepalli-653278287"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://vinnu584.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-a855f7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:vinaykumard95@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-f97316?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to-Thesis%20%7C%20Working%20Student-22c55e?style=for-the-badge" alt="Open to opportunities">
+</p>
 
-I build forecasting models, BI dashboards and LLM applications that turn messy business data into decisions.
+### 👋 About me
 
-#### 🔭 Featured projects
+I build **machine learning and AI systems that answer business questions**: forecasting demand, predicting failures and churn, and LLM agents that query data safely. Then I take them to production with APIs, tests and monitoring.
 
-| Project | What it shows |
+Before data science I spent **10 years building and running retail and wholesale businesses** in India. I know what a forecast error costs in unsold stock, which is why my projects end with a decision, not just a metric.
+
+- 🎓 **M.Sc. Data Science & Business Intelligence**, ISM Munich
+- 💼 **Founder of an AI automation studio**: workflow automation, apps and websites for small businesses
+- 🌐 **Senior Delivery Specialist, BoostMySites AI Solutions** (2025–2026): full-stack web delivery and client requirements
+- 🎯 **Looking for:** master's thesis or working-student role in data science, ML or AI engineering (Munich or remote)
+
+---
+
+### 🚀 Featured projects
+
+Every project uses **real data**, has a **measured result**, **automated tests and CI**, and a README explaining the decisions.
+
+#### 🧠 LLMs & AI agents
+<p>
+  <a href="https://github.com/vinnu584/sql-analyst-agent"><img src="assets/cards/sql-analyst-agent.svg" width="32%" alt="SQL Analyst Agent"></a>
+  <a href="https://github.com/vinnu584/mini-gpt-from-scratch"><img src="assets/cards/mini-gpt-from-scratch.svg" width="32%" alt="Mini GPT from Scratch"></a>
+  <a href="https://github.com/vinnu584/rag-document-assistant"><img src="assets/cards/rag-document-assistant.svg" width="32%" alt="RAG Document Assistant"></a>
+</p>
+
+#### 📈 Machine learning & forecasting
+<p>
+  <a href="https://github.com/vinnu584/retail-demand-forecasting"><img src="assets/cards/retail-demand-forecasting.svg" width="32%" alt="Retail Demand Forecasting"></a>
+  <a href="https://github.com/vinnu584/predictive-maintenance-rul"><img src="assets/cards/predictive-maintenance-rul.svg" width="32%" alt="Predictive Maintenance"></a>
+  <a href="https://github.com/vinnu584/customer-churn-prediction"><img src="assets/cards/customer-churn-prediction.svg" width="32%" alt="Customer Churn Prediction"></a>
+</p>
+
+#### ⚙️ Engineering, data & statistics
+<p>
+  <a href="https://github.com/vinnu584/ml-model-api"><img src="assets/cards/ml-model-api.svg" width="32%" alt="ML Model API"></a>
+  <a href="https://github.com/vinnu584/retail-data-pipeline"><img src="assets/cards/retail-data-pipeline.svg" width="32%" alt="Retail Data Pipeline"></a>
+  <a href="https://github.com/vinnu584/ab-testing-analysis"><img src="assets/cards/ab-testing-analysis.svg" width="32%" alt="A/B Test Analysis"></a>
+</p>
+
+---
+
+### 🛠️ Tech stack
+
+| Area | Tools |
 |---|---|
-| [**Retail Demand Forecasting**](https://github.com/vinnu584/retail-demand-forecasting): weekly demand for 200 products, linear models vs LightGBM in a rolling-origin backtest (−20% error vs baseline) | Time-series feature engineering, model evaluation, business framing |
-| [**Customer Churn Prediction**](https://github.com/vinnu584/customer-churn-prediction): SHAP explanations, profit-based targeting and a Streamlit retention dashboard | Classification, explainable AI, BI dashboards |
-| [**RAG Document Assistant**](https://github.com/vinnu584/rag-document-assistant): hybrid BM25 + TF-IDF retrieval with cited Claude answers and retrieval evaluation | LLM applications, information retrieval, evaluation |
-| [**Predictive Maintenance**](https://github.com/vinnu584/predictive-maintenance-rul): remaining useful life of jet engines from 14 sensor streams (NASA C-MAPSS), test RMSE 12 cycles, 92% of near-failure engines caught | Time-series features, grouped validation, maintenance decisions |
-| [**Mini GPT from Scratch**](https://github.com/vinnu584/mini-gpt-from-scratch): decoder-only transformer in PyTorch, trained on Shakespeare (perplexity 5.3) | Transformers, attention, deep learning fundamentals |
-| [**ML Model API**](https://github.com/vinnu584/ml-model-api): FastAPI service with validation, Docker, CI/CD and PSI drift monitoring | MLOps, deployment, monitoring |
-| [**SQL Analyst Agent**](https://github.com/vinnu584/sql-analyst-agent): LLM agent that answers business questions by writing guarded, read-only SQL; 20-question evaluation set | AI agents, tool use, LLM safety |
-| [**Retail Data Pipeline**](https://github.com/vinnu584/retail-data-pipeline): 541k transactions → tested star-schema warehouse (DuckDB) → BI dashboard with RFM and cohorts | SQL, data modelling, data quality, BI |
-| [**A/B Test Analysis**](https://github.com/vinnu584/ab-testing-analysis): real 90k-player experiment; SRM check, z-tests, bootstrap, power and peeking simulation | Statistics, experimentation, decision-making |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) |
+| **ML & statistics** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-2C7BB6?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-FF0D57?style=flat-square) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) |
+| **Deep learning & LLMs** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square) ![Agents](https://img.shields.io/badge/Tool--use%20Agents-6E40C9?style=flat-square) |
+| **Data & BI** | ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=flat-square&logo=knime&logoColor=black) |
+| **MLOps & engineering** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
+| **Automation** | ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) |
 
-#### 🛠 Tools
-Python · pandas · scikit-learn · LightGBM · XGBoost · PyTorch · SHAP · SQL · DuckDB · SciPy · Power BI · Streamlit · FastAPI · Docker · GitHub Actions · Git · n8n · Claude & Gemini APIs
+---
 
-#### 🎯 Currently
-Looking for a **master's thesis** or **working-student role** in data science, machine learning or AI (Munich or remote).
+### 🧭 How I work
 
-📫 [LinkedIn](https://linkedin.com/in/vinay-kumar-dachepalli-653278287) · vinaykumard95@gmail.com · [Portfolio](https://vinnu584.github.io)
+- **Business question first.** Every project starts with a decision someone has to make, and ends with a recommendation.
+- **Honest evaluation.** Baselines, time-based or grouped validation, and stated limitations instead of flattering numbers.
+- **Production habits.** Tests, CI, Docker, input validation, data-quality checks and monitoring, even in portfolio projects.
+
+---
+
+<p align="center">
+  <i>Open to master's thesis and working-student opportunities in data science, ML and AI. Let's talk!</i><br><br>
+  <a href="https://linkedin.com/in/vinay-kumar-dachepalli-653278287"><b>LinkedIn</b></a> · <a href="mailto:vinaykumard95@gmail.com"><b>vinaykumard95@gmail.com</b></a> · <a href="https://vinnu584.github.io"><b>vinnu584.github.io</b></a>
+</p>
