@@ -1,0 +1,22 @@
+### Hi, I'm Vinay 👋
+
+**Data Scientist / ML Engineer** · M.Sc. Data Science & Business Intelligence at ISM Munich · before data, 10 years building and running a retail and wholesale business in India.
+
+I build forecasting models, BI dashboards and LLM applications that turn messy business data into decisions.
+
+#### 🔭 Featured projects
+
+| Project | What it shows |
+|---|---|
+| [**Retail Demand Forecasting**](https://github.com/vinnu584/retail-demand-forecasting): weekly demand for 200 products, linear models vs LightGBM in a rolling-origin backtest (−20% error vs baseline) | Time-series feature engineering, model evaluation, business framing |
+| [**Customer Churn Prediction**](https://github.com/vinnu584/customer-churn-prediction): SHAP explanations, profit-based targeting and a Streamlit retention dashboard | Classification, explainable AI, BI dashboards |
+| [**RAG Document Assistant**](https://github.com/vinnu584/rag-document-assistant): hybrid BM25 + TF-IDF retrieval with cited Claude answers and retrieval evaluation | LLM applications, information retrieval, evaluation |
+| [**Wine Quality Prediction**](https://github.com/vinnu584/Wine-quality-prediction): imbalanced classification, 0.94 ROC-AUC, Flask + Docker | Model selection, deployment |
+
+#### 🛠 Tools
+Python · pandas · scikit-learn · LightGBM · XGBoost · SHAP · SQL · Power BI · Streamlit · Flask · Docker · Git · n8n · Claude & Gemini APIs
+
+#### 🎯 Currently
+Looking for a **master's thesis** or **working-student role** in data science, machine learning or AI (Munich or remote).
+
+📫 [LinkedIn](https://linkedin.com/in/vinay-kumar-dachepalli-653278287) · vinaykumard95@gmail.com · [Portfolio](https://vinnu584.github.io)
