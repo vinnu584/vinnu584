@@ -14,9 +14,12 @@ I build forecasting models, BI dashboards and LLM applications that turn messy b
 | [**Predictive Maintenance**](https://github.com/vinnu584/predictive-maintenance-rul): remaining useful life of jet engines from 14 sensor streams (NASA C-MAPSS), test RMSE 12 cycles, 92% of near-failure engines caught | Time-series features, grouped validation, maintenance decisions |
 | [**Mini GPT from Scratch**](https://github.com/vinnu584/mini-gpt-from-scratch): decoder-only transformer in PyTorch, trained on Shakespeare (perplexity 5.3) | Transformers, attention, deep learning fundamentals |
 | [**ML Model API**](https://github.com/vinnu584/ml-model-api): FastAPI service with validation, Docker, CI/CD and PSI drift monitoring | MLOps, deployment, monitoring |
+| [**SQL Analyst Agent**](https://github.com/vinnu584/sql-analyst-agent): LLM agent that answers business questions by writing guarded, read-only SQL; 20-question evaluation set | AI agents, tool use, LLM safety |
+| [**Retail Data Pipeline**](https://github.com/vinnu584/retail-data-pipeline): 541k transactions → tested star-schema warehouse (DuckDB) → BI dashboard with RFM and cohorts | SQL, data modelling, data quality, BI |
+| [**A/B Test Analysis**](https://github.com/vinnu584/ab-testing-analysis): real 90k-player experiment; SRM check, z-tests, bootstrap, power and peeking simulation | Statistics, experimentation, decision-making |
 
 #### 🛠 Tools
-Python · pandas · scikit-learn · LightGBM · XGBoost · PyTorch · SHAP · SQL · Power BI · Streamlit · FastAPI · Docker · GitHub Actions · Git · n8n · Claude & Gemini APIs
+Python · pandas · scikit-learn · LightGBM · XGBoost · PyTorch · SHAP · SQL · DuckDB · SciPy · Power BI · Streamlit · FastAPI · Docker · GitHub Actions · Git · n8n · Claude & Gemini APIs
 
 #### 🎯 Currently
 Looking for a **master's thesis** or **working-student role** in data science, machine learning or AI (Munich or remote).
