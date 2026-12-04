@@ -26,6 +26,11 @@ Before data science I spent **10 years building and running retail and wholesale
 
 Every project uses **real data**, has a **measured result**, **automated tests and CI**, and a README explaining the decisions.
 
+#### 🏭 Industry project
+<p>
+  <a href="https://github.com/vinnu584/beverage-demand-forecasting"><img src="assets/cards/beverage-demand-forecasting.svg" width="32%" alt="Beverage Demand Forecasting"></a>
+</p>
+
 #### 🧠 LLMs & AI agents
 <p>
   <a href="https://github.com/vinnu584/sql-analyst-agent"><img src="assets/cards/sql-analyst-agent.svg" width="32%" alt="SQL Analyst Agent"></a>
